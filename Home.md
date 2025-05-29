@@ -69,8 +69,6 @@ _**(Content schedule and content are subject to change)**_
 
 ***
 
-
-
 * [Perceptrons and Neural Networks](https://github.com/ua-datalab/MLWorkshops/wiki/Perceptrons-and-Neural-Networks)
 * [Autoencoders](https://github.com/ua-datalab/MLWorkshops/wiki/Autoencoders)
 * [Generative Adversarial Networks](https://github.com/ua-datalab/MLWorkshops/wiki/Generative-Adversarial-Networks)
@@ -82,7 +80,7 @@ _**(Content schedule and content are subject to change)**_
 
 ***
 
-**Collaborators:** Brenda Huppenthal, Megh Krishnaswamy, Enrique Noriega, Carlos Lizárraga. 
+**Collaborators:** Brennon Huppenthal, Megh Krishnaswamy, Enrique Noriega, Carlos Lizárraga. 
 
 
 Created: 06/11/2024 (C. Lizárraga)
