@@ -6,7 +6,7 @@
 
 ***
 
-## From Neural Networks to Transformers: The Evolution of Machine Learning
+## From Neural Networks to Transformers: The Evolution of Deep Learning
 
 ### Topic Overview
 
