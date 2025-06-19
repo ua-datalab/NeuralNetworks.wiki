@@ -37,21 +37,10 @@ Upon completion of this eight-session workshop series, participants will be able
 
 ***
 
-**RESOURCES AND NOTES:**
 
-**Register(?)** to join in person or via Zoom.
+### Fall 2024
 
-**When:** Tuesdays @ 1 PM
-
-**Where:** Weaver Science and Engineering Library, Room 212.
-
-**Zoom:** (?)
-
-_**(Content schedule and content are subject to change)**_
-
-### Fall 2025
-
-**Instructors:** Enrique Noriega,  Carlos Lizárraga
+**Instructors:** Brennon Huppenthal, Megh Krishnaswamy
 
 
 ## Workshop Overview
